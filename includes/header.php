@@ -17,6 +17,9 @@
             <?php if ($user && $user['role']==='student'): ?>
             <a href="<?=url('my_orders.php')?>">Đơn của tôi</a>
             <?php endif; ?>
+            <a href="<?=url('labthuchanh/index.php')?>">
+                   Lab thực hành
+            </a>    
         </nav>
         <div class="nav-actions">
             <?php if ($user && $user['role']==='admin'): ?>
