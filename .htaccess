@@ -1,0 +1,4 @@
+<FilesMatch "^(database\.sql|README\.txt)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
